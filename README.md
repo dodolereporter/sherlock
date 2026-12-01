@@ -22,7 +22,7 @@ Sherlock, la mascotte de l'assistant d'ITHome chez OPAC SAVOIE, en 3D temps rée
 
 ## Thèmes présents
 
-Printemps, été, automne, hiver, Nouvel An, Épiphanie, Chandeleur, Saint-Valentin, Mardi gras, Pâques. Les dix fichiers passent le contrôle automatique.
+Les quatre saisons : printemps, été, automne, hiver. Les onze fêtes : Nouvel An, Épiphanie, Chandeleur, Saint-Valentin, Mardi gras, Pâques, 1er mai, Fête de la musique, 14 juillet, Halloween, Noël. Les quinze fichiers passent le contrôle automatique.
 
 ## Chemins dans les scripts
 
@@ -30,7 +30,5 @@ Les scripts contiennent des chemins en dur du poste où ils ont été écrits (`
 
 ## Pas encore là
 
-- Quatre thèmes restent à produire : Fête de la musique, 14 juillet, Halloween, Noël.
-- Le 1er mai est à refaire, son fichier n'est donc pas publié.
 - La loupe n'a pas encore de verre grossissant.
 - Les animations de thème n'ont pas toutes été relues image par image.

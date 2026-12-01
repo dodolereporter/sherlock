@@ -11,9 +11,14 @@ Tout se fait en direct dans le Blender ouvert, par le connecteur MCP. Rien n'est
 - **Animation « souleve »** refaite (panique : bras en moulinets, pieds qui battent, bouche qui crie). Elle est dans `../sherlock.glb`, vérifié conforme (30 os, 30 animations). L'ancienne version est dans `../sauvegarde-avant-20-11/`.
 - **Fichiers par thème** (`sherlock-<thème>.glb` + `.json`, tous vérifiés conformes) : printemps, ete, automne, hiver, nouvel_an, epiphanie, chandeleur, saint_valentin, mardi_gras, paques.
 
+## Fait le 30/11/2026
+
+- Les cinq thèmes manquants sont exportés et vérifiés conformes : noel, halloween, musique, quatorze_juillet, premier_mai (refait avec le muguet corrigé). Pour relancer un export, ouvrir d'abord `sherlock-en-cours.blend` : la scène vide de Blender n'a ni caméra ni cible, et les images de contrôle échouent.
+- Les quinze tenues sont livrées dans `@opac/web-core` 0.9.1 (`src/sherlock/modele/tenues/`, table `SHERLOCK_TENUES`), avec le calendrier (`src/sherlock/tenues.ts`).
+
 ## Ce qui reste
 
-1. **Thèmes à produire** : musique, quatorze_juillet, halloween, noel, et **premier_mai à refaire** (son fichier date d'avant la correction du muguet qui traversait la main).
+1. ~~Thèmes à produire~~ : fait le 30/11/2026.
 2. **Verre de la loupe** (effet grossissant) : la lentille est écrite dans `sherlock_build.py` mais **désactivée** (`LOUPE_VERRE = False`).
    - Le `.glb` exporté porte bien les extensions de verre (`KHR_materials_transmission`, `_ior`, `_volume`), que three.js sait rendre.
    - Dans Eevee la lentille sort **blanche** : la réfraction ne trouve pas le visage derrière, quels que soient le mode (SLAB, SPHERE), l'épaisseur (0 à 0,4) et l'indice. Cause non trouvée.
